@@ -33,9 +33,9 @@ public class DetailSuhuActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detail_suhu);
 
-        edInputSuhu = findViewById(R.id.edInputLuas);
-        txtHasilSuhu = findViewById(R.id.txtHasilLuas);
-        spSuhu = findViewById(R.id.spLuas);
+        edInputSuhu = findViewById(R.id.edInputSuhu);
+        txtHasilSuhu = findViewById(R.id.txtHasilSuhu);
+        spSuhu = findViewById(R.id.spSuhu);
         tbHitung = findViewById(R.id.tbHitungSuhu);
 
         String[] dataSuhu = new String[] {"Cel to Re", "Cel to Far", "Re to Cel", "Re to Far"};
